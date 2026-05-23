@@ -8,6 +8,7 @@ exports.handler = async(event) => {
         body: JSON.stringify({
             message: 'Hello from Claude Code + CDK!',
             bucket: process.env.BUCKET_NAME,
+        timestamp: new Date().toISOString(),
         }),
     };
 };
