@@ -6,3 +6,6 @@ cdk.out/
 *.d.ts
 .DS_Store
 
+
+# .env はコミットしちゃダメだった...
+.env
